@@ -1,0 +1,24 @@
+{
+  "name": "cinematic-powerpoint",
+  "version": "1.0.0",
+  "description": "Cinematic, movie-like PowerPoint decks: Ken Burns camera, Morph moves, reel transitions where slides grow out of each other, click-driven live talks, music and a self-playing film mode, with lint, render and rehearsal tools.",
+  "author": {
+    "name": "FM15-hc",
+    "url": "https://github.com/FM15-hc"
+  },
+  "homepage": "https://github.com/FM15-hc/cinematic-powerpoint",
+  "repository": "https://github.com/FM15-hc/cinematic-powerpoint",
+  "license": "MIT",
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "presentation",
+    "slides",
+    "cinematic",
+    "morph",
+    "ken-burns",
+    "animation",
+    "transitions",
+    "python-pptx"
+  ]
+}

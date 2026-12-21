@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+
+# What the examples and tools write: decks, renders, rehearsals
+out/
+preview/
+rehearsal*/
+*.pptx
+*.mp4
+*.mkv
+~$*
+
+# Keys stay out of the repository
+.env
+*.env
+
+.DS_Store
+Thumbs.db
