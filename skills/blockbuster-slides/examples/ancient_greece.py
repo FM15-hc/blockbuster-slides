@@ -78,7 +78,7 @@ deck.closing("ΕΥΧΑΡΙΣΤΩ", subtitle="Thank you", image=hero)
 
 deck.credits([("Sources", ["Thucydides, History of the Peloponnesian War", "Herodotus, Histories",
                            "Plutarch, Life of Pericles"]),
-              ("Images", ["Procedural matte paintings (cinematic-powerpoint)"])],
+              ("Images", ["Procedural matte paintings (Blockbuster Slides)"])],
              title="Ancient Greece", image=night)
 
 path = deck.save(os.path.join(out, "Ancient_Greece.pptx"))

@@ -1,8 +1,8 @@
-# Cinematic PowerPoint
+# Blockbuster Slides
 
-**A Claude skill for PowerPoint decks that play like a film's opening titles.**
+**Turn any PowerPoint deck into a blockbuster.**
 
-Dimmed full-bleed photos under a slow Ken Burns camera, large tracked serif titles, light
+A Claude skill for PowerPoint decks that play like a film's opening titles. Dimmed full-bleed photos under a slow Ken Burns camera, large tracked serif titles, light
 flares, mist, letterbox bars and film grain, Morph camera moves between slides, word-by-word
 quotes and rolling credits. It is all native PowerPoint: the deck plays in PowerPoint itself,
 every animation stays editable in the Animation Pane, and a self-playing version exports to
@@ -33,18 +33,18 @@ at the result and fixes what it finds.
 **Claude Code, as a plugin.** In a terminal:
 
 ```
-claude plugin marketplace add FM15-hc/cinematic-powerpoint
-claude plugin install cinematic-powerpoint@cinematic-powerpoint
+claude plugin marketplace add FM15-hc/blockbuster-slides
+claude plugin install blockbuster-slides@blockbuster-slides
 ```
 
 Or type `/plugin` inside Claude Code and add the marketplace there.
 
-**Claude Code, by hand.** Copy the folder `skills/cinematic-powerpoint` into
+**Claude Code, by hand.** Copy the folder `skills/blockbuster-slides` into
 `~/.claude/skills/` (on Windows `%USERPROFILE%\.claude\skills\`).
 
-**Claude apps.** Download `cinematic-powerpoint.zip` from the latest
-[release](https://github.com/FM15-hc/cinematic-powerpoint/releases) (or zip the
-`skills/cinematic-powerpoint` folder yourself) and upload it under Plugins
+**Claude apps.** Download `blockbuster-slides.zip` from the latest
+[release](https://github.com/FM15-hc/blockbuster-slides/releases) (or zip the
+`skills/blockbuster-slides` folder yourself) and upload it under Plugins
 ([claude.ai/plugins](https://claude.ai/plugins)) → Add → Upload plugin. Claude can build decks
 there. Rendering, video export, adding music and rehearsal need PowerPoint on Windows, so they
 only run where Claude works on your own Windows PC, as in Claude Code.
@@ -82,7 +82,7 @@ deck.
 Or call the library yourself:
 
 ```python
-import sys; sys.path.insert(0, "skills/cinematic-powerpoint/scripts")
+import sys; sys.path.insert(0, "skills/blockbuster-slides/scripts")
 from cinematic import Deck
 
 deck = Deck(style="epic", letterbox=True, grain=0.07)        # epic | noir | ember | frost
@@ -96,8 +96,8 @@ deck.save("Rome.pptx")
 The two examples need no photos: `backdrop.scene()` paints matte-painting plates in their place.
 
 ```
-python skills/cinematic-powerpoint/examples/ancient_greece.py out   # 16 slides, every recipe, movie mode
-python skills/cinematic-powerpoint/examples/live_talk.py out        # a short click-driven live talk
+python skills/blockbuster-slides/examples/ancient_greece.py out   # 16 slides, every recipe, movie mode
+python skills/blockbuster-slides/examples/live_talk.py out        # a short click-driven live talk
 ```
 
 The slides of `ancient_greece.py` (the rolling credits that end it are left out):
@@ -115,7 +115,7 @@ The slides of `ancient_greece.py` (the rolling credits that end it are left out)
 ## What's inside
 
 ```
-skills/cinematic-powerpoint/
+skills/blockbuster-slides/
 ├── SKILL.md       what Claude reads: the style, the workflow and the API
 ├── scripts/       the library and the tools
 ├── references/    motion, recipes, reel transitions and live talks in depth
@@ -135,3 +135,5 @@ transitions were studied from a Mix Slides reel on Instagram. Ideas, not code, c
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+If it makes your slides better, give it a ⭐ so others can find it too.

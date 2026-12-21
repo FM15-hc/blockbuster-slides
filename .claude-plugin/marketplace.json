@@ -1,15 +1,15 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "cinematic-powerpoint",
-  "description": "Cinematic PowerPoint: a Claude skill for decks that play like a film.",
+  "name": "blockbuster-slides",
+  "description": "Blockbuster Slides: turn any PowerPoint deck into a blockbuster.",
   "owner": {
     "name": "FM15-hc",
     "url": "https://github.com/FM15-hc"
   },
   "plugins": [
     {
-      "name": "cinematic-powerpoint",
-      "description": "Cinematic, movie-like PowerPoint decks: Ken Burns camera, Morph moves, reel transitions, click-driven live talks, music and a self-playing film mode, with lint, render and rehearsal tools.",
+      "name": "blockbuster-slides",
+      "description": "Turn any PowerPoint deck into a blockbuster: Ken Burns camera, Morph moves, reel transitions where slides grow out of each other, click-driven live talks, music and a self-playing film mode, with lint, render and rehearsal tools.",
       "source": "./",
       "category": "productivity"
     }
