@@ -1,10 +1,10 @@
 ---
-name: blockbuster-slides
+name: cinematic-slides
 description: Build cinematic, movie-like PowerPoint decks (.pptx) that play like a film's opening titles: dimmed full-bleed photos under a slow Ken Burns camera, huge tracked serif titles, flares, god rays, mist, letterbox bars, grain, Morph camera moves, word-by-word quotes, rolling credits, music and a self-playing MP4 movie mode. Also live talks where each click brings the next result and music pauses for a video, and reel-style transitions where every slide grows out of the one before, for new decks or added to a finished one, content unchanged. Use this whenever the user wants a presentation, PowerPoint or slides that should look impressive, epic, cinematic, dramatic or animated, "like a movie/trailer/documentary" or "like that reel", for school projects, talks, timelines, pitches or a video made from slides, and whenever they mention Morph, Ken Burns, click-by-click reveals, slides that transform into each other, or "make it look like that video". Prefer it over the generic pptx skill when visual impact matters.
 license: MIT
 ---
 
-# Blockbuster Slides
+# Cinematic Slides
 
 Decks that feel like a film. Two layers make that happen:
 

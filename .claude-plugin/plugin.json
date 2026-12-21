@@ -1,13 +1,13 @@
 {
-  "name": "blockbuster-slides",
-  "version": "1.0.0",
+  "name": "cinematic-slides",
+  "version": "1.0.1",
   "description": "Turn any PowerPoint deck into a blockbuster: Ken Burns camera, Morph moves, reel transitions where slides grow out of each other, click-driven live talks, music and a self-playing film mode, with lint, render and rehearsal tools.",
   "author": {
     "name": "FM15-hc",
     "url": "https://github.com/FM15-hc"
   },
-  "homepage": "https://github.com/FM15-hc/blockbuster-slides",
-  "repository": "https://github.com/FM15-hc/blockbuster-slides",
+  "homepage": "https://github.com/FM15-hc/cinematic-slides",
+  "repository": "https://github.com/FM15-hc/cinematic-slides",
   "license": "MIT",
   "keywords": [
     "powerpoint",

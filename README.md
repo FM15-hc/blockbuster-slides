@@ -1,4 +1,4 @@
-# Blockbuster Slides
+# Cinematic Slides
 
 **Turn any PowerPoint deck into a blockbuster.**
 
@@ -33,18 +33,18 @@ at the result and fixes what it finds.
 **Claude Code, as a plugin.** In a terminal:
 
 ```
-claude plugin marketplace add FM15-hc/blockbuster-slides
-claude plugin install blockbuster-slides@blockbuster-slides
+claude plugin marketplace add FM15-hc/cinematic-slides
+claude plugin install cinematic-slides@cinematic-slides
 ```
 
 Or type `/plugin` inside Claude Code and add the marketplace there.
 
-**Claude Code, by hand.** Copy the folder `skills/blockbuster-slides` into
+**Claude Code, by hand.** Copy the folder `skills/cinematic-slides` into
 `~/.claude/skills/` (on Windows `%USERPROFILE%\.claude\skills\`).
 
-**Claude apps.** Download `blockbuster-slides.zip` from the latest
-[release](https://github.com/FM15-hc/blockbuster-slides/releases) (or zip the
-`skills/blockbuster-slides` folder yourself) and upload it under Plugins
+**Claude apps.** Download `cinematic-slides.zip` from the latest
+[release](https://github.com/FM15-hc/cinematic-slides/releases) (or zip the
+`skills/cinematic-slides` folder yourself) and upload it under Plugins
 ([claude.ai/plugins](https://claude.ai/plugins)) → Add → Upload plugin. Claude can build decks
 there. Rendering, video export, adding music and rehearsal need PowerPoint on Windows, so they
 only run where Claude works on your own Windows PC, as in Claude Code.
@@ -82,7 +82,7 @@ deck.
 Or call the library yourself:
 
 ```python
-import sys; sys.path.insert(0, "skills/blockbuster-slides/scripts")
+import sys; sys.path.insert(0, "skills/cinematic-slides/scripts")
 from cinematic import Deck
 
 deck = Deck(style="epic", letterbox=True, grain=0.07)        # epic | noir | ember | frost
@@ -96,8 +96,8 @@ deck.save("Rome.pptx")
 The two examples need no photos: `backdrop.scene()` paints matte-painting plates in their place.
 
 ```
-python skills/blockbuster-slides/examples/ancient_greece.py out   # 16 slides, every recipe, movie mode
-python skills/blockbuster-slides/examples/live_talk.py out        # a short click-driven live talk
+python skills/cinematic-slides/examples/ancient_greece.py out   # 16 slides, every recipe, movie mode
+python skills/cinematic-slides/examples/live_talk.py out        # a short click-driven live talk
 ```
 
 The slides of `ancient_greece.py` (the rolling credits that end it are left out):
@@ -115,7 +115,7 @@ The slides of `ancient_greece.py` (the rolling credits that end it are left out)
 ## What's inside
 
 ```
-skills/blockbuster-slides/
+skills/cinematic-slides/
 ├── SKILL.md       what Claude reads: the style, the workflow and the API
 ├── scripts/       the library and the tools
 ├── references/    motion, recipes, reel transitions and live talks in depth
